@@ -1,0 +1,21 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+env/
+venv/
+.venv/
+*.venv
+
+# 本地生成配置文件（运行后自动生成，不需要上传云端）
+obstacle_config.json
+
+# Streamlit缓存
+.streamlit/
+.streamlit/cache/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.log
